@@ -1,2 +1,2 @@
-USER_NAME=("debbie@gmail.com")
-PASSWORD=("")
+USER_NAME=("student@gmail.com")
+PASSWORD=("vikh45")
